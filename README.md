@@ -3,7 +3,7 @@
 ImerTek makes small, free iPhone apps that each do one job well, with no ads, no accounts, no
 subscriptions and no tracking.
 
-**Website:** [imertek.ca](https://imertek.ca) (being set up)
+**Website:** [imertek.ca](https://imertek.ca) (source: [imertek.github.io](https://github.com/ImerTek/imertek.github.io))
 
 This repo holds the documents that every ImerTek app follows. The apps themselves each have their
 own repo in the ImerTek GitHub organization.
